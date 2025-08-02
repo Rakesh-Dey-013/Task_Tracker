@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+
+body {
+    margin: 0;
+    font-family: "Chakra Petch", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+    font-family: "Chakra Petch", sans-serif;
+}
+
+button {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logo {
+    font-family: "Iceland", sans-serif;
+}
+
+
