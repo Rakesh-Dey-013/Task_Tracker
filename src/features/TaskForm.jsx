@@ -22,7 +22,7 @@ const TaskForm = ({ onClose }) => {
   };
 
   return (
-   <div className="fixed inset-0 backdrop-blur-[1px] flex items-center justify-center z-50">
+   <div className="fixed inset-0 backdrop-blur-[1px] flex items-center justify-center z-50 m-3">
 
       <div className="bg-zinc-900/90 p-6 rounded-lg w-full max-w-md border border-gray-600">
         <div className="flex justify-between items-center mb-4">
