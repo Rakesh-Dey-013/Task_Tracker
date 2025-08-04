@@ -6,7 +6,7 @@ A sleek and responsive Task Management Web Application built with modern UI and 
 
 ## 🚀 Live Website
 
-🔗 [Click Here to Visit](https://rakesh-dey-013.github.io/Task_Tracker)
+🔗 [Click Here to Visit](https://task-tracker-beta-bice.vercel.app/)
 
 ---
 
